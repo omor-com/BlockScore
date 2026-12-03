@@ -1,0 +1,6 @@
+{
+  "name": "BlockScore — Apartment Neighborhood Explorer",
+  "description": "Pin candidate apartments on Google Maps, compare real transit and walking times to work, gyms, and grocery stores, and score each listing.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
